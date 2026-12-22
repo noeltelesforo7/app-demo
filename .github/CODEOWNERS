@@ -1,0 +1,5 @@
+# CODEOWNERS del repositorio app-demo
+
+* @noeltelesforo7
+/docs/ @noeltelesforo7
+/.github/ @noeltelesforo7
